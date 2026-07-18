@@ -1,0 +1,20 @@
+# 构建产物
+build/
+*.o
+*.a
+*.so
+
+# 构建日志
+*.log
+
+# SDK 安装包 / 第三方依赖下载(~485MB,不入库)
+downloads/
+
+# macOS
+.DS_Store
+
+# 🔴 凭据类,绝不入库(微信读书 api_key / cookie 只存在设备上)
+config.lua
+*.cookie
+*secret*
+*credential*
